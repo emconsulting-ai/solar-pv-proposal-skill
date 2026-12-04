@@ -1,0 +1,13 @@
+{
+  "_nota": "Valores ILUSTRATIVOS. Substitua pelas premissas da sua empresa.",
+  "produtividade_kwh_kwp_dia": 4.5,
+  "perdas": 0.18,
+  "custo_epc_r_wp": 3.20,
+  "reajuste_anual": 0.06,
+  "desconto_assinatura": 0.15,
+  "parcela_compensavel_padrao": 0.80,
+  "modulo_wp": 550,
+  "area_modulo_m2": 2.6,
+  "prazo_obra_dias": 120,
+  "validade_dias": 15
+}

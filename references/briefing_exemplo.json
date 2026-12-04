@@ -1,0 +1,8 @@
+{
+  "_nota": "Cliente FICTÍCIO para teste.",
+  "cliente": "Indústria Exemplo Ltda",
+  "consumo_kwh_mes": 30000,
+  "tarifa_media": 0.95,
+  "area_telhado_m2": 2500,
+  "prazo_decisao_dias": 30
+}
